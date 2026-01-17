@@ -1,0 +1,49 @@
+{
+  "name": "@acheronlabs/mcp-discord",
+  "version": "1.2.0",
+  "description": "MCP server for searching Discord messages using Discord's native search API",
+  "author": "Dimensional Team",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-discord": "./dist/index.js",
+    "mcp-discord-setup": "./dist/setup.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AcheronLabs/mcp-discord.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "setup": "node dist/setup.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "release": "release-it"
+  },
+  "keywords": [
+    "mcp",
+    "discord",
+    "search",
+    "claude",
+    "anthropic"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "release-it": "19.2.2",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
